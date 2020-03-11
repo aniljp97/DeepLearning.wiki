@@ -99,3 +99,6 @@ Code:
 
 Output:
 ![](https://github.com/aniljp97/DeepLearning/blob/master/Lab1/Screenshots/Part8_output.png)
+
+
+[Video Walk-Through](https://github.com/aniljp97/DeepLearning/blob/master/Lab1/Videos/Python_Lab1.mp4)
