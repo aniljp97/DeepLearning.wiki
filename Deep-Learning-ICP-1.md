@@ -12,7 +12,7 @@ We work with it accordingly.  The only EDA changes made was changing the 'diagno
 ![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-1/Screen%20Shots/SC2.png)
 
 We then want to see how the accuracy of the model differences between the dataset's unchanged values and its values normalized.
-![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-1/Screen%20Shots/SC4.png)
+![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-1/Screen%20Shots/SC3.png)
 
 This is what we get:
 ![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-1/Screen%20Shots/SC5.png)
