@@ -8,7 +8,7 @@ Then removed scaling of the data and saw decrease in accuracy and large increase
 Here are the results:
 ![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-2/Screen%20Shots/SC-1.png)
 
-I plotted the results of the train and validation accuracy and loss.  
+I plotted the results of the train and validation accuracy and loss of 5 image.  
 
 ![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-2/Screen%20Shots/SC-4.png)
 
