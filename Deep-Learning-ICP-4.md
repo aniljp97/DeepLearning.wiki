@@ -8,4 +8,4 @@ And print out the first 5 of the normalized images from the dataset first with t
 ![](https://github.com/aniljp97/DeepLearning/blob/master/ICP-4/Screen%20Shots/SC-4.png)
 Luckily, we see that all these images were predicted correctly.
 
-[Video Run-Through](https://github.com/aniljp97/DeepLearning/blob/master/ICP-4/Videos/VID_4.mp4)
+[Video Run-Through](https://github.com/aniljp97/DeepLearning/blob/master/ICP-4/Videos/VID-4.mp4)
