@@ -1,9 +1,9 @@
 The dataset consists of 5 attributes:
-•	Province_State – Province/State within a country or region (some as null).
-•	Country_Region – Country/Region.
-•	Date – Date in the format of yyyy-mm-dd.
-•	ConfirmedCases – Integer value of confirmed cases at the date in the location of that row.
-•	Fatalities – Integer value of fatalities at the data in the location of that row.
+* Province_State – Province/State within a country or region (some as null).
+* Country_Region – Country/Region.
+* Date – Date in the format of yyyy-mm-dd.
+* ConfirmedCases – Integer value of confirmed cases at the date in the location of that row.
+* Fatalities – Integer value of fatalities at the data in the location of that row.
 
 As the encoding of the data goes, we have the Date attribute as a datetime object:
 df_train['Date'] = pd.to_datetime(df_train.Date) 
