@@ -31,5 +31,7 @@ Here is the printing result of the code:
 [Video Run-Through](https://github.com/aniljp97/DeepLearning/blob/master/Final%20Project/Increment%201/Video/VID-1.mp4)
 
 Contributors:
+
 Anil Patel
+
 Debbie Kirchner
